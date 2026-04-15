@@ -1,0 +1,47 @@
+tool: ya-cttool
+tool_dir: ct-tools/ya-cttool
+tool_name_formated: Atlas
+runner:
+  build:
+    output_dir: build
+    cmd: ./build.sh ya-cttool
+    docker:
+      dockerfile: Dockerfile.build
+      build_ctx: docker
+      image: local/cttbench-build
+      working_dir: /ct-tools
+      volumes: 
+        - src: ct-tools
+          dst: /ct-tools
+        - src: bench-libs
+          dst: /bench-libs
+  setup:
+    # output_dir:
+    # cmd: setup.sh
+    # docker:
+    #   dockerfile: Dockerfile
+    #   build_ctx: docker
+    #   image: local/ya-cttool
+    #   working_dir: /home/ya-cttool/cttbench
+    #   volumes: 
+    #     - src: ya-cttool
+    #       dst: /home/ya-cttool/cttbench
+    #     - src: bench-libs
+    #       dst: /bench-libs
+  run:
+    output_dir: results
+    cmd: python3 analyze.py
+    docker:
+      dockerfile: Dockerfile
+      build_ctx: docker
+      image: local/ya-cttool-cttbench
+      working_dir: /home/ya-cttool/cttbench
+      volumes: 
+        - src: ct-tools/ya-cttool
+          dst: /home/ya-cttool/cttbench
+        - src: bench-libs
+          dst: /bench-libs
+
+  targets:
+    src_main_dir: targets
+    build_dir: build

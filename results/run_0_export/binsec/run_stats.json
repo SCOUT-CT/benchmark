@@ -1,0 +1,67 @@
+{
+  "tinyaes-aes_encrypt": {
+    "elapsed_time": 50.592372,
+    "max_rss": 331188,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/tinyaes-aes_encrypt/tinyaes-aes_encrypt.toml -sse-depth 20000 -sse-script config/checkct/tinyaes-aes_encrypt.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/tinyaes-aes_encrypt"
+  },
+  "ctexamples-math_multct": {
+    "elapsed_time": 0.117258,
+    "max_rss": 56788,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_multct/ctexamples-math_multct.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_mult.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_multct"
+  },
+  "ctexamples-math_multnonct1": {
+    "elapsed_time": 3599.645723,
+    "max_rss": 68960,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_multnonct1/ctexamples-math_multnonct1.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_mult.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_multnonct1"
+  },
+  "ctexamples-overapproximation": {
+    "elapsed_time": 56.553843,
+    "max_rss": 212948,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-overapproximation/atlas1-report.toml -sse-depth 20000 -sse-script config/checkct/atlas1-report.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-overapproximation"
+  },
+  "ctexamples-passwordnonct": {
+    "elapsed_time": 0.137036,
+    "max_rss": 58880,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-passwordnonct/ctexamples-passwordnonct.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-psswd.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-passwordnonct"
+  },
+  "ctexamples-math_sqmct": {
+    "elapsed_time": 0.124913,
+    "max_rss": 58624,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_sqmct/ctexamples-math_sqmct.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_sqm.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_sqmct"
+  },
+  "ctexamples-sbox": {
+    "elapsed_time": 0.11056599999999998,
+    "max_rss": 58236,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-sbox/ctexamples-sbox.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-sbox.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-sbox"
+  },
+  "hydrogen-sign": {
+    "elapsed_time": 165.871808,
+    "max_rss": 671564,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/hydrogen-sign/hydrogen-sign.toml -sse-depth 200000 -sse-script config/checkct/hydrogen-sign.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/hydrogen-sign"
+  },
+  "ctexamples-passwordct": {
+    "elapsed_time": 0.122461,
+    "max_rss": 57076,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-passwordct/ctexamples-passwordct.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-psswd.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-passwordct"
+  },
+  "bearssl-aes_ct_cbcenc": {
+    "elapsed_time": 753.320411,
+    "max_rss": 558264,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/bearssl-aes_ct_cbcenc/bearssl-aes_ct_cbcenc.toml -sse-depth 20000 -sse-script config/checkct/bearssl-aes_ct_cbcenc.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/bearssl-aes_ct_cbcenc"
+  },
+  "ctexamples-math_sqmnonct": {
+    "elapsed_time": 3599.747286,
+    "max_rss": 71292,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_sqmnonct/ctexamples-math_sqmnonct.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_sqm.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_sqmnonct"
+  },
+  "ctexamples-math_multnonct3": {
+    "elapsed_time": 3599.845726,
+    "max_rss": 68224,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_multnonct3/ctexamples-math_multnonct3.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_mult.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_multnonct3"
+  },
+  "ctexamples-math_multnonct2": {
+    "elapsed_time": 3599.770287,
+    "max_rss": 67992,
+    "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_multnonct2/ctexamples-math_multnonct2.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_mult.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_multnonct2"
+  }
+}

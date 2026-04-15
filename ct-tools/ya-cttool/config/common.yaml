@@ -1,0 +1,10 @@
+outputs:
+  dir: results
+  save_explored_states: false
+  save_results: true
+  save_metadata: true
+logging:
+  file_level: info
+  stream_level: warning
+progress_bars_disabled: false
+timeout: 36000

@@ -1,0 +1,34 @@
+tinyaes-aes_encrypt:TraceFunc+1d3 -> tinyaes-aes_encrypt:RunTarget+0 ($6936D782748EAFCC)
+  tinyaes-aes_encrypt:RunTarget+17 -> tinyaes-aes_encrypt:run+0 ($8598A42E44BB5F90)
+    tinyaes-aes_encrypt:run+73 -> tinyaes-aes_encrypt:AES_init_ctx+0 ($745477A7D6523A5B)
+      [L] tinyaes-aes_encrypt:KeyExpansion+57 (memory access)
+        - Number of calls: 10
+        - Tree depth: 2.00 +/- 0.00, min 2, max 2
+        - Mutual information: 6.95 +/- 0.05 bits, min 6.83 bits, max 7.02 bits
+        - Cond. guessing entropy: 1.40 +/- 0.04, min 1.35, max 1.50, score 99.60 +/- 0.04
+        - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+      [L] tinyaes-aes_encrypt:KeyExpansion+5b (memory access)
+        - Number of calls: 10
+        - Tree depth: 2.00 +/- 0.00, min 2, max 2
+        - Mutual information: 6.95 +/- 0.07 bits, min 6.83 bits, max 7.06 bits
+        - Cond. guessing entropy: 1.40 +/- 0.05, min 1.32, max 1.49, score 99.59 +/- 0.05
+        - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+      [L] tinyaes-aes_encrypt:KeyExpansion+5f (memory access)
+        - Number of calls: 10
+        - Tree depth: 2.00 +/- 0.00, min 2, max 2
+        - Mutual information: 6.94 +/- 0.05 bits, min 6.85 bits, max 7.04 bits
+        - Cond. guessing entropy: 1.42 +/- 0.05, min 1.33, max 1.50, score 99.58 +/- 0.05
+        - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+      [L] tinyaes-aes_encrypt:KeyExpansion+63 (memory access)
+        - Number of calls: 10
+        - Tree depth: 2.00 +/- 0.00, min 2, max 2
+        - Mutual information: 6.98 +/- 0.05 bits, min 6.86 bits, max 7.03 bits
+        - Cond. guessing entropy: 1.39 +/- 0.03, min 1.35, max 1.46, score 99.61 +/- 0.03
+        - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+    tinyaes-aes_encrypt:run+89 -> tinyaes-aes_encrypt:AES_ECB_encrypt+0 ($A6BD1AD39C7604B2)
+      [L] tinyaes-aes_encrypt:Cipher+40 (memory access)
+        - Number of calls: 160
+        - Tree depth: 2.00 +/- 0.00, min 2, max 2
+        - Mutual information: 6.97 +/- 0.06 bits, min 6.79 bits, max 7.12 bits
+        - Cond. guessing entropy: 1.39 +/- 0.05, min 1.28, max 1.52, score 99.60 +/- 0.05
+        - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00

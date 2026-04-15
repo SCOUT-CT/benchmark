@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-math_sqmct...
+bin_path: build/ctexamples-math_sqmct
+config_path: config/ctexamples-math_sqmct.yaml
+Analyzed of ctexamples-math_sqmct ended without error.
+Results saved for ctexamples-math_sqmct.

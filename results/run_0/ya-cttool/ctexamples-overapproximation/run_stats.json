@@ -1,0 +1,1 @@
+{"max_rss": 152068, "elapsed_time": 2.936977, "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-overapproximation.yaml --target build/ctexamples-overapproximation"}

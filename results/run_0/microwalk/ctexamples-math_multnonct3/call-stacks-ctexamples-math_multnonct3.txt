@@ -1,0 +1,8 @@
+ctexamples-math_multnonct3:TraceFunc+1d3 -> ctexamples-math_multnonct3:RunTarget+0 ($215571EB0592A54E)
+  ctexamples-math_multnonct3:RunTarget+52 -> ctexamples-math_multnonct3:binary_mult_nonct_3+0 ($37AF79AA21285660)
+    [L] ctexamples-math_multnonct3:binary_mult_nonct_3+28 (jump)
+      - Number of calls: 1
+      - Tree depth: 11.00 +/- 0.00, min 11, max 11
+      - Mutual information: 7.64 +/- 0.00 bits, min 7.64 bits, max 7.64 bits
+      - Cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+      - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00

@@ -1,0 +1,8 @@
+ctexamples-sbox:TraceFunc+1d3 -> ctexamples-sbox:RunTarget+0 ($215571EB0592A54E)
+  ctexamples-sbox:RunTarget+49 -> ctexamples-sbox:sbox_substitute+0 ($F7E2E70481EB1633)
+    [L] ctexamples-sbox:sbox_substitute+4a (memory access)
+      - Number of calls: 16
+      - Tree depth: 2.00 +/- 0.00, min 2, max 2
+      - Mutual information: 6.30 +/- 0.08 bits, min 6.07 bits, max 6.38 bits
+      - Cond. guessing entropy: 1.19 +/- 0.05, min 1.14, max 1.33, score 99.62 +/- 0.10
+      - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00

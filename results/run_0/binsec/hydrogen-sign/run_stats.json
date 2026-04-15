@@ -1,0 +1,1 @@
+{"max_rss": 671564, "elapsed_time": 165.871808, "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/hydrogen-sign/hydrogen-sign.toml -sse-depth 200000 -sse-script config/checkct/hydrogen-sign.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/hydrogen-sign"}

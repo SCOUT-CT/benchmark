@@ -1,0 +1,186 @@
+{
+    "benchmark": "bearssl-aes_big_cbcdec",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 205,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 206,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 207,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 208,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 209,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 210,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 211,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 212,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 213,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 214,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 215,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 216,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 217,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 218,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 219,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 220,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 230,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 231,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 232,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 233,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 234,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 235,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 236,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 237,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 238,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 239,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 240,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 241,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 242,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 243,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 244,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_big_dec.c",
+            "line": 245,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 63,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 64,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 65,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 66,
+            "type": "memory"
+        }
+    ]
+}

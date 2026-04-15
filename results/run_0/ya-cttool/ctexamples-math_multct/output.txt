@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-math_multct...
+bin_path: build/ctexamples-math_multct
+config_path: config/ctexamples-math_multct.yaml
+Analyzed of ctexamples-math_multct ended without error.
+Results saved for ctexamples-math_multct.

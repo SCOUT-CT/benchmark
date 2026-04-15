@@ -1,0 +1,1 @@
+{"max_rss": 180864, "elapsed_time": 10.841538, "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_sqmnonct.yaml --target build/ctexamples-math_sqmnonct"}

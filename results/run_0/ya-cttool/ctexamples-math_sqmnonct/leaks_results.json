@@ -1,0 +1,26 @@
+[
+    {
+        "binary_file": "build/ctexamples-math_sqmnonct",
+        "binary_address": "0x1396",
+        "type": "branching",
+        "color": "red",
+        "source": {
+            "file": "math_op.c",
+            "line": 59,
+            "fullpath": "",
+            "funcname": "square_mult_nonct"
+        }
+    },
+    {
+        "binary_file": "build/ctexamples-math_sqmnonct",
+        "binary_address": "0x121e",
+        "type": "branching",
+        "color": "red",
+        "source": {
+            "file": "math_op.c",
+            "line": 9,
+            "fullpath": "",
+            "funcname": "count_effective_bits"
+        }
+    }
+]

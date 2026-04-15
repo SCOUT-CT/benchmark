@@ -1,0 +1,14 @@
+ARG UID
+ARG DEBIAN_FRONTEND=noninteractive
+FROM ubuntu:24.04
+ARG UID
+ARG DEBIAN_FRONTEND
+
+RUN if id "ubuntu" &>/dev/null; then userdel -r ubuntu; fi
+RUN useradd -m -u ${UID} cttbench
+
+RUN apt update && apt install -y texlive-full python3-pygments
+
+WORKDIR /home/cttbench
+
+USER cttbench

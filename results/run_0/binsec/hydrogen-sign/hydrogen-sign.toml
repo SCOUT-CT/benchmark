@@ -1,0 +1,13 @@
+["CT report"."Instructions status"]
+insecure = []
+unknown = ["0x004011b8", "0x00402fbb", "0x004030d3"]
+[Exploration]
+branches = 373
+completed_paths = 0
+failed_asserts = 0
+instructions = 17745
+max_depth = 17651
+paths = 14
+total_asserts = 0
+unique_insts = 667
+unknown_paths = 14

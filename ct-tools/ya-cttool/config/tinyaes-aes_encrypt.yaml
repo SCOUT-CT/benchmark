@@ -1,0 +1,8 @@
+min_consolidation_threshold: 10
+max_consolidation_threshold: 10000
+source_code_dirs:
+  - /bench-libs/tiny-AES-c
+  - targets/tiny-AES-c
+hooks:
+  plugin: ""
+  symbol_names: []

@@ -1,0 +1,18 @@
+targets:
+  # - ctexamples-*
+  # - bearssl-*
+  # - hydrogen-*
+  # - tinyaes-*
+  - pqcrystals_*
+libs_dir: bench-libs
+container_libs_dir: /bench-libs
+tools_dir: ct-tools
+truth_src: results/_truth
+logging:
+  file_level: INFO
+  stream_level: WARNING
+# TODO : implement default scripts
+# defaults:
+#   build_script: tools/build.sh
+#   clean_script: tools/clean.sh
+#   setup_script: tools/setup.sh

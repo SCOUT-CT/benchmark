@@ -1,0 +1,17 @@
+\begin{table}
+    \centering
+    \begin{tabularx}{\linewidth}{l Y Y Y Y Y}
+        \toprule
+        \textbf{Tool} & \textbf{tp} & \textbf{proven tp} & \textbf{fp} & \textbf{fn}  & \textbf{tp + fp} \\
+        \midrule
+{% for k,r in rows.items() -%}
+    {{ k | latex }} & {{ r[0] | latex }} & {{ r[1] | latex }} & {{ r[2] | latex }} & {{ r[3] | latex }} & {{ r[4] | latex }} \\
+    {% if not loop.last %}
+    \midrule
+    {% endif %}
+{% endfor %}
+        \bottomrule
+    \end{tabularx}
+    \caption{ {{ caption | latex }} }
+    \label{{ "{" }}{{ label }}{{ "}" }}
+\end{table}

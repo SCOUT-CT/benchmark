@@ -1,0 +1,5 @@
+Analyzing build/tinyaes-aes_encrypt...
+bin_path: build/tinyaes-aes_encrypt
+config_path: config/tinyaes-aes_encrypt.yaml
+Analyzed of tinyaes-aes_encrypt ended without error.
+Results saved for tinyaes-aes_encrypt.

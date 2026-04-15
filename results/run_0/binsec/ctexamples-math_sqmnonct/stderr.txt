@@ -1,0 +1,2 @@
+[checkct:warning] Exploration is incomplete:
+                  - timeout has left (at least) 21 pending paths (-sse-timeout)

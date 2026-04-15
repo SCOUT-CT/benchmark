@@ -1,0 +1,13 @@
+Target: build/ctexamples-math_multnonct1
+Running target ctexamples-math_multnonct1...
+00:00:00 [info] Enabling process monitor
+00:00:00 [info] Start testcase thread -> pipeline start
+00:00:03 [info] Pipeline completed, executing final analysis steps
+00:00:03 [info] [analyze:cfl] Running control flow leakage analysis
+00:00:03 [info] [analyze:cfl] Control flow leakage analysis completed, writing results
+00:00:03 [info] [analyze:cfl] Writing analysis result
+00:00:03 [rslt] [analyze:cfl] Total number of leakages: 2
+00:00:03 [rslt] [analyze:cfl] Unique leaking instructions: 2
+00:00:04 [info] [monitor] Maximum private memory size: 200773632 bytes (191.473 MB)
+00:00:04 [info] Program completed.
+Running target ctexamples-math_multnonct1 successful.

@@ -1,0 +1,32 @@
+[sse:info] Empty path worklist: halting ...
+[sse:info] SMT queries
+             Preprocessing simplifications
+               total          367
+               true           56
+               false          153
+               constant enum  158
+             
+             Satisfiability queries
+               total          15
+               sat            10
+               unsat          0
+               unknown        5
+               time           165.35
+               average        11.02
+             
+           Exploration
+             total paths                      14
+             completed/cut paths              0
+             pending paths                    0
+             stale paths                      14
+             failed assertions                0
+             branching points                 373
+             max path depth                   17651
+             visited instructions (unrolled)  17745
+             visited instructions (static)    667
+             
+           
+[checkct:result] Program status is : unknown (165.832)
+[checkct:info] 0 visited path covering 667 instructions
+[checkct:info] 370 / 373 control flow checks pass
+[checkct:info] 14152 / 14152 memory access checks pass

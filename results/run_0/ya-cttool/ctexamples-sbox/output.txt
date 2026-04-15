@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-sbox...
+bin_path: build/ctexamples-sbox
+config_path: config/ctexamples-sbox.yaml
+Analyzed of ctexamples-sbox ended without error.
+Results saved for ctexamples-sbox.

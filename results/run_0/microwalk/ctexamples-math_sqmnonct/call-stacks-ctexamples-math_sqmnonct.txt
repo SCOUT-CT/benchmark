@@ -1,0 +1,15 @@
+ctexamples-math_sqmnonct:TraceFunc+1d3 -> ctexamples-math_sqmnonct:RunTarget+0 ($215571EB0592A54E)
+  ctexamples-math_sqmnonct:RunTarget+57 -> ctexamples-math_sqmnonct:square_mult_nonct+0 ($A11D973F5FCA4005)
+    [L] ctexamples-math_sqmnonct:square_mult_nonct+5d (jump)
+      - Number of calls: 1
+      - Tree depth: 11.00 +/- 0.00, min 11, max 11
+      - Mutual information: 7.64 +/- 0.00 bits, min 7.64 bits, max 7.64 bits
+      - Cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+      - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+    ctexamples-math_sqmnonct:square_mult_nonct+22 -> ctexamples-math_sqmnonct:count_effective_bits+0 ($2B6092C15C6B13B3)
+      [L] ctexamples-math_sqmnonct:count_effective_bits+33 (jump)
+        - Number of calls: 1
+        - Tree depth: 11.00 +/- 0.00, min 11, max 11
+        - Mutual information: 7.64 +/- 0.00 bits, min 7.64 bits, max 7.64 bits
+        - Cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00
+        - Min. cond. guessing entropy: 1.00 +/- 0.00, min 1.00, max 1.00, score 100.00 +/- 0.00

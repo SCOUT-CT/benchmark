@@ -1,0 +1,32 @@
+[checkct:result] Instruction 0x00401923 has control flow leak (0.079s)
+[sse:info] SMT queries
+             Preprocessing simplifications
+               total          4105210
+               true           2380833
+               false          1601834
+               constant enum  122543
+             
+             Satisfiability queries
+               total          1960707
+               sat            61291
+               unsat          1899416
+               unknown        0
+               time           3183.11
+               average        0.00
+             
+           Exploration
+             total paths                      61292
+             completed/cut paths              61271
+             pending paths                    21
+             stale paths                      0
+             failed assertions                0
+             branching points                 4166501
+             max path depth                   901
+             visited instructions (unrolled)  25322971
+             visited instructions (static)    90
+             
+           
+[checkct:result] Program status is : insecure (3600.066)
+[checkct:info] 61271 visited paths covering 90 instructions
+[checkct:info] 4105210 / 4105211 control flow checks pass
+[checkct:info] 24106185 / 24106185 memory access checks pass

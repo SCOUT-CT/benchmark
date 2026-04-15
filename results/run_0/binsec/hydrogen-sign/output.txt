@@ -1,0 +1,3 @@
+Analyzing build/hydrogen-sign...
+Analyzed of hydrogen-sign ended without error.
+Results saved for hydrogen-sign.

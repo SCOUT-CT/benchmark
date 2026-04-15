@@ -1,0 +1,3 @@
+checkct_stats_file: tinyaes-aes_encrypt.toml
+sse_depth: 20000
+sse_script: checkct/tinyaes-aes_encrypt.cfg

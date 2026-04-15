@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-passwordct...
+bin_path: build/ctexamples-passwordct
+config_path: config/ctexamples-passwordct.yaml
+Analyzed of ctexamples-passwordct ended without error.
+Results saved for ctexamples-passwordct.

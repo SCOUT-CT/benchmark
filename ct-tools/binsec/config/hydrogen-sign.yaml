@@ -1,0 +1,3 @@
+checkct_stats_file: hydrogen-sign.toml
+sse_depth: 200000
+sse_script: checkct/hydrogen-sign.cfg

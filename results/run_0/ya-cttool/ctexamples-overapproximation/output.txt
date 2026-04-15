@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-overapproximation...
+bin_path: build/ctexamples-overapproximation
+config_path: config/ctexamples-overapproximation.yaml
+Analyzed of ctexamples-overapproximation ended without error.
+Results saved for ctexamples-overapproximation.

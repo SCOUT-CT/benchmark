@@ -1,0 +1,21 @@
+{
+    "benchmark": "ctexamples-overapproximation",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "utils.c",
+            "line": 62,
+            "type": "memory"
+        },
+        {
+            "source_file": "utils.c",
+            "line": 64,
+            "type": "memory"
+        },
+        {
+            "source_file": "utils.c",
+            "line": 71,
+            "type": "memory"
+        }
+    ]
+}

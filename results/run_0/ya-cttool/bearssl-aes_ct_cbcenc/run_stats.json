@@ -1,0 +1,1 @@
+{"max_rss": 257684, "elapsed_time": 28.393728, "command": "/usr/local/bin/ya-cttool full --config config/bearssl-aes_ct_cbcenc.yaml --target build/bearssl-aes_ct_cbcenc"}

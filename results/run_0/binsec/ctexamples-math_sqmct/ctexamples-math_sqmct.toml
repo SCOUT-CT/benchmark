@@ -1,0 +1,13 @@
+["CT report"."Instructions status"]
+insecure = []
+unknown = []
+[Exploration]
+branches = 98
+completed_paths = 1
+failed_asserts = 0
+instructions = 1076
+max_depth = 1076
+paths = 1
+total_asserts = 0
+unique_insts = 82
+unknown_paths = 0

@@ -1,0 +1,33 @@
+[checkct:result] Instruction 0x004018cd has memory access leak (0.078s)
+[sse:info] Empty path worklist: halting ...
+[sse:info] SMT queries
+             Preprocessing simplifications
+               total          27
+               true           20
+               false          5
+               constant enum  2
+             
+             Satisfiability queries
+               total          2
+               sat            2
+               unsat          0
+               unknown        0
+               time           0.00
+               average        0.00
+             
+           Exploration
+             total paths                      4
+             completed/cut paths              0
+             pending paths                    0
+             stale paths                      4
+             failed assertions                0
+             branching points                 27
+             max path depth                   449
+             visited instructions (unrolled)  449
+             visited instructions (static)    49
+             
+           
+[checkct:result] Program status is : insecure (0.081)
+[checkct:info] 0 visited path covering 49 instructions
+[checkct:info] 27 / 27 control flow checks pass
+[checkct:info] 206 / 207 memory access checks pass

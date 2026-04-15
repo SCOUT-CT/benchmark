@@ -1,0 +1,1 @@
+{"max_rss": 161468, "elapsed_time": 3.275526, "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_sqmct.yaml --target build/ctexamples-math_sqmct"}

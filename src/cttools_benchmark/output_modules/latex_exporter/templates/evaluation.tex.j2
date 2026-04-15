@@ -1,0 +1,17 @@
+\begin{table}
+    \centering
+    \begin{tabularx}{\linewidth}{l Y Y Y Y Y}
+        \toprule
+        \textbf{Benchmark} & \textbf{tp} & \textbf{proven tp} & \textbf{fp} & \textbf{fn}  & \textbf{tp + fp} \\
+        \midrule
+{% for r in rows -%}
+    {{ r.benchmark | latex }} & {{ r.tp | latex }} & {{ r.tp_proven | latex }} & {{ r.fp | latex }} & {{ r.fn | latex }} & {{ r.total | latex }} \\
+    {% if not loop.last %}
+    \midrule
+    {% endif %}
+{% endfor %}
+        \bottomrule
+    \end{tabularx}
+    \caption{ {{ caption | latex }} }
+    \label{{ "{" }}{{ label }}{{ "}" }}
+\end{table}

@@ -1,0 +1,15 @@
+\begin{table}
+    \centering
+    \begin{tabularx}{\linewidth}{l Y Y Y Y Y}
+        \toprule
+        \textbf{Benchmark} & \textbf{\#V} & \textbf{T} & \textbf{M} & \textbf{S} & \textbf{GtS} \\
+        \midrule
+{% for r in rows -%}
+        {{ r.benchmark | latex }} & {{ r.count }} & {{ r.T }} & {{ r.M }} & {{ r.S }} & {{ r.GtS }} \\
+{% endfor %}
+        \bottomrule
+    \end{tabularx}
+    \caption{ {{ caption | latex }} \textbf{\#V}: Number of reported vulnerabilites, 
+    \textbf{T}: Analysis time in seconds, \textbf{M}: Peak resident set size, \textbf{S}: End analysis status (\CIRCLE secure, \Circle insecure, \LEFTcircle unknown), \textbf{GtS}: Ground truth end analysis status}
+    \label{{"{"}}{{ label | latex }}{{"}"}}
+\end{table}

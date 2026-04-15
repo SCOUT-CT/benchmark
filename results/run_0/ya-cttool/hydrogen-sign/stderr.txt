@@ -1,0 +1,13 @@
+Trying to perform analysis with consolidation threshold 16384
+WARNING  | 2025-08-28 16:53:14,622 | cle.backends.tls.tls_object | The provided object has an invalid tls_data_size. Skip TLS loading.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4205259-4205481 and ignore 4205259-4205481.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4212688-4212697 and ignore 4212688-4212697.
+WARNING  | 2025-08-28 16:53:14,625 | angr.knowledge_plugins.debug_variables | Unsupported variable with overlapping scopes. Have "None" with 4212688-4212697 and ignore 4212688-4212697.
+CFG has 927 nodes and 1793 edges
+No memory write with tainted address, and no orange CC violation

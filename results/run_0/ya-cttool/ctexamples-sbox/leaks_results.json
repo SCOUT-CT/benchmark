@@ -1,0 +1,14 @@
+[
+    {
+        "binary_file": "build/ctexamples-sbox",
+        "binary_address": "0x11e0",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "sbox.c",
+            "line": 10,
+            "fullpath": "",
+            "funcname": "sbox_substitute"
+        }
+    }
+]

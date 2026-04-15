@@ -1,0 +1,14 @@
+Target: build/ctexamples-passwordct
+Running target ctexamples-passwordct...
+00:00:00 [info] Enabling process monitor
+00:00:00 [info] Found 16 testcase files.
+00:00:00 [info] Start testcase thread -> pipeline start
+00:00:02 [info] Pipeline completed, executing final analysis steps
+00:00:02 [info] [analyze:cfl] Running control flow leakage analysis
+00:00:02 [info] [analyze:cfl] Control flow leakage analysis completed, writing results
+00:00:02 [info] [analyze:cfl] Writing analysis result
+00:00:02 [rslt] [analyze:cfl] Total number of leakages: 0
+00:00:02 [rslt] [analyze:cfl] Unique leaking instructions: 0
+00:00:02 [info] [monitor] Maximum private memory size: 144986112 bytes (138.270 MB)
+00:00:02 [info] Program completed.
+Running target ctexamples-passwordct successful.

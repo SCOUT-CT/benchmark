@@ -1,0 +1,26 @@
+[
+    {
+        "binary_file": "build/ctexamples-math_multnonct1",
+        "binary_address": "0x1268",
+        "type": "branching",
+        "color": "red",
+        "source": {
+            "file": "math_op.c",
+            "line": 21,
+            "fullpath": "",
+            "funcname": "binary_mult_nonct_1"
+        }
+    },
+    {
+        "binary_file": "build/ctexamples-math_multnonct1",
+        "binary_address": "0x1215",
+        "type": "branching",
+        "color": "red",
+        "source": {
+            "file": "math_op.c",
+            "line": 9,
+            "fullpath": "",
+            "funcname": "count_effective_bits"
+        }
+    }
+]

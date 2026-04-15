@@ -1,0 +1,3 @@
+checkct_stats_file: pqcrystals-kyber.toml
+sse_depth: 200000
+sse_script: checkct/pqcrystals-kyber.cfg

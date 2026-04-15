@@ -1,0 +1,25 @@
+\begin{table}
+    \centering
+    \begin{tabularx}{\linewidth}{l Y Y Y Y Y}
+        \toprule
+        \textbf{Benchmark} & \textbf{\#V} & \textbf{T} & \textbf{M} & \textbf{S} & \textbf{GtS} \\
+        \midrule
+bearssl-aes\_ct\_cbcenc & 0 & 12.25 & 89.9 MiB & unknown & secure\\
+ctexamples-math\_multct & 0 & 3.66 & 79.7 MiB & unknown & secure\\
+ctexamples-math\_multnonct1 & 2 & 4.30 & 93.3 MiB & insecure & insecure\\
+ctexamples-math\_multnonct2 & 2 & 4.24 & 86.8 MiB & insecure & insecure\\
+ctexamples-math\_multnonct3 & 1 & 3.69 & 87.3 MiB & insecure & insecure\\
+ctexamples-math\_sqmct & 0 & 4.00 & 80.9 MiB & unknown & secure\\
+ctexamples-math\_sqmnonct & 2 & 4.22 & 92.3 MiB & insecure & insecure\\
+ctexamples-overapproximation & 1 & 1.49 & 71.9 MiB & insecure & insecure\\
+ctexamples-passwordct & 0 & 2.72 & 66.4 MiB & unknown & secure\\
+ctexamples-passwordnonct & 1 & 2.71 & 65.8 MiB & insecure & insecure\\
+ctexamples-sbox & 1 & 3.09 & 78.7 MiB & insecure & insecure\\
+hydrogen-sign & 0 & 3.07 & 78.9 MiB & unknown & secure\\
+tinyaes-aes\_encrypt & 5 & 7.81 & 92.4 MiB & insecure & insecure\\
+        \bottomrule
+    \end{tabularx}
+    \caption{ Microwalk : Summary of the results with performance indicators. \textbf{\#V}: Number of reported vulnerabilites, 
+    \textbf{T}: Analysis time in seconds, \textbf{M}: Peak resident set size, \textbf{S}: End analysis status, \textbf{GtS}: Ground truth end analysis status}
+    \label{tab:microwalk-res-summ}
+\end{table}

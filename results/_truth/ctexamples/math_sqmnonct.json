@@ -1,0 +1,16 @@
+{
+    "benchmark": "ctexamples-math_sqmnonct",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "math_op.c",
+            "line": 9,
+            "type": "branching"
+        },
+        {
+            "source_file": "math_op.c",
+            "line": 59,
+            "type": "branching"
+        }
+    ]
+}

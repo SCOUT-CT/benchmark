@@ -1,0 +1,42 @@
+tool: binsec
+tool_dir: ct-tools/binsec
+tool_name_formated: Binsec
+runner:
+  build:
+    output_dir: build
+    cmd: ./build.sh binsec
+    docker:
+      dockerfile: Dockerfile.build
+      build_ctx: docker
+      image: local/cttbench-build
+      working_dir: /ct-tools
+      volumes: 
+        - src: ct-tools
+          dst: /ct-tools
+        - src: bench-libs
+          dst: /bench-libs
+  setup:
+    # output_dir:
+    # cmd: setup.sh
+    # docker:
+    #   dockerfile: Dockerfile
+    #   build_ctx: docker
+    #   image: local/binsec
+    #   working_dir: /home/opam/cttbench/binsec
+    #   volumes:
+    #     - src: .
+    #       dst: /home/opam/cttbench
+  run:
+    output_dir: results
+    cmd: python3 analyze.py
+    docker:
+      dockerfile: Dockerfile
+      build_ctx: docker
+      image: ya-cttool/cttbench-binsec-run
+      working_dir: /home/cttbench/work
+      volumes:
+        - src: ct-tools/binsec
+          dst: /home/cttbench/work
+  targets:
+    src_main_dir: targets
+    build_dir: build

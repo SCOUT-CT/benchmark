@@ -1,0 +1,11 @@
+{
+    "benchmark": "ctexamples-sbox",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "sbox.c",
+            "line": 10,
+            "type": "memory"
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+[checkct:result] Instruction 0x00401934 has memory access leak (0.084s)
+[checkct:result] Instruction 0x00401938 has memory access leak (0.084s)
+[checkct:result] Instruction 0x0040193c has memory access leak (0.084s)
+[checkct:result] Instruction 0x00401940 has memory access leak (0.084s)
+[checkct:result] Instruction 0x004019fa has memory access leak (0.120s)
+[checkct:result] Instruction 0x004018d4 has control flow leak (3.018s)
+[sse:info] Empty path worklist: halting ...
+[sse:info] SMT queries
+             Preprocessing simplifications
+               total          813
+               true           494
+               false          153
+               constant enum  166
+             
+             Satisfiability queries
+               total          44
+               sat            31
+               unsat          12
+               unknown        1
+               time           50.27
+               average        1.14
+             
+           Exploration
+             total paths                      35
+             completed/cut paths              0
+             pending paths                    0
+             stale paths                      35
+             failed assertions                0
+             branching points                 841
+             max path depth                   6268
+             visited instructions (unrolled)  6746
+             visited instructions (static)    520
+             
+           
+[checkct:result] Program status is : insecure (50.558)
+[checkct:info] 0 visited path covering 520 instructions
+[checkct:info] 839 / 841 control flow checks pass
+[checkct:info] 2609 / 2614 memory access checks pass

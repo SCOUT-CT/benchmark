@@ -1,0 +1,3 @@
+Analyzing build/tinyaes-aes_encrypt...
+Analyzed of tinyaes-aes_encrypt ended without error.
+Results saved for tinyaes-aes_encrypt.

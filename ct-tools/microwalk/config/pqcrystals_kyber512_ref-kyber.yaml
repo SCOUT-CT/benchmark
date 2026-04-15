@@ -1,0 +1,8 @@
+base-file: config.yaml
+---
+testcase:
+  module: random
+  module-options:
+    length: 16
+    amount: 200
+    output-directory: $$$TESTCASE_DIRECTORY$$$

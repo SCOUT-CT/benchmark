@@ -1,0 +1,43 @@
+tool: microwalk
+tool_dir: ct-tools/microwalk
+tool_name_formated: Microwalk
+runner:
+  build:
+    output_dir: build
+    cmd: ./build.sh microwalk
+    docker:
+      dockerfile: Dockerfile.build
+      build_ctx: docker
+      image: local/cttbench-build
+      working_dir: /ct-tools
+      volumes: 
+        - src: ct-tools
+          dst: /ct-tools
+        - src: bench-libs
+          dst: /bench-libs
+  setup:
+    output_dir:
+    cmd: ./setup.sh
+    docker:
+      dockerfile: Dockerfile
+      build_ctx: docker
+      image: local/microwalk:custom
+      working_dir: /home/mw/run
+      volumes:
+        - src: ct-tools/microwalk
+          dst: /home/mw/run
+  run:
+    output_dir: results
+    cmd: ./analyze.sh
+    docker:
+      dockerfile: Dockerfile
+      build_ctx: docker
+      image: local/microwalk:custom
+      working_dir: /home/mw/run
+      volumes:
+        - src: ct-tools/microwalk
+          dst: /home/mw/run
+
+  targets:
+    src_main_dir: targets
+    build_dir: build

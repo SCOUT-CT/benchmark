@@ -1,0 +1,6 @@
+testcases/*
+!testcases/ctexamples-passwordct
+!testcases/ctexamples-passwordnonct
+!testcases/ctexamples-sbox512
+!.gitkeep
+results/*

@@ -1,0 +1,14 @@
+[
+    {
+        "binary_file": "build/ctexamples-passwordnonct",
+        "binary_address": "0x129e",
+        "type": "branching",
+        "color": "red",
+        "source": {
+            "file": "check_password.c",
+            "line": 14,
+            "fullpath": "",
+            "funcname": "check_password_nonct"
+        }
+    }
+]

@@ -1,0 +1,1 @@
+{"max_rss": 212948, "elapsed_time": 56.553843, "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-overapproximation/atlas1-report.toml -sse-depth 20000 -sse-script config/checkct/atlas1-report.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-overapproximation"}

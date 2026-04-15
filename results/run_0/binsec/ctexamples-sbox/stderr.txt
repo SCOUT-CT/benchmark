@@ -1,0 +1,9 @@
+[sse:warning] Enumeration of jump targets @ 0x00401882 hit the limit 3 and may be incomplete
+[sse:warning] Cut path 3 (non executable) @ 0x00000000
+[sse:warning] Cut path 2 (non executable) @ 0xffffffffffffffff
+[sse:warning] Cut path 1 (non executable) @ 0xfeffffffffffffff
+[sse:warning] Threat to completeness :
+              - some jump targets may have been omitted (-sse-jump-enum)
+[checkct:warning] Exploration is incomplete:
+                  - 3 paths fell into non executable code segments
+                  - some jump targets may have been omitted (-sse-jump-enum)

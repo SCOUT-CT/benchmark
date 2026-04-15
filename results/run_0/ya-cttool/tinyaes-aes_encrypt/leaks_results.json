@@ -1,0 +1,62 @@
+[
+    {
+        "binary_file": "build/tinyaes-aes_encrypt",
+        "binary_address": "0x12d1",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "aes.c",
+            "line": 191,
+            "fullpath": "",
+            "funcname": "KeyExpansion"
+        }
+    },
+    {
+        "binary_file": "build/tinyaes-aes_encrypt",
+        "binary_address": "0x12d5",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "aes.c",
+            "line": 192,
+            "fullpath": "",
+            "funcname": "KeyExpansion"
+        }
+    },
+    {
+        "binary_file": "build/tinyaes-aes_encrypt",
+        "binary_address": "0x12d9",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "aes.c",
+            "line": 193,
+            "fullpath": "",
+            "funcname": "KeyExpansion"
+        }
+    },
+    {
+        "binary_file": "build/tinyaes-aes_encrypt",
+        "binary_address": "0x12dd",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "aes.c",
+            "line": 194,
+            "fullpath": "",
+            "funcname": "KeyExpansion"
+        }
+    },
+    {
+        "binary_file": "build/tinyaes-aes_encrypt",
+        "binary_address": "0x1397",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "aes.c",
+            "line": 258,
+            "fullpath": "",
+            "funcname": "Cipher"
+        }
+    }
+]

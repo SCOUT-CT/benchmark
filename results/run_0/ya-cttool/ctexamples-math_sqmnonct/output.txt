@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-math_sqmnonct...
+bin_path: build/ctexamples-math_sqmnonct
+config_path: config/ctexamples-math_sqmnonct.yaml
+Analyzed of ctexamples-math_sqmnonct ended without error.
+Results saved for ctexamples-math_sqmnonct.

@@ -1,0 +1,3 @@
+Analyzing build/ctexamples-math_sqmct...
+Analyzed of ctexamples-math_sqmct ended without error.
+Results saved for ctexamples-math_sqmct.

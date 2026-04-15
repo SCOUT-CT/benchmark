@@ -1,0 +1,3 @@
+Trying to perform analysis with consolidation threshold 1024
+CFG has 68 nodes and 82 edges
+Orange CC violation discovered. Trying again with larger consolidation threshold.

@@ -1,0 +1,32 @@
+[checkct:result] Instruction 0x00401b82 has control flow leak (0.074s)
+[sse:info] SMT queries
+             Preprocessing simplifications
+               total          9547223
+               true           3182423
+               false          3182400
+               constant enum  3182400
+             
+             Satisfiability queries
+               total          3182422
+               sat            3182422
+               unsat          0
+               unknown        0
+               time           2818.95
+               average        0.00
+             
+           Exploration
+             total paths                      3182423
+             completed/cut paths              3182400
+             pending paths                    23
+             stale paths                      0
+             failed assertions                0
+             branching points                 12729646
+             max path depth                   402
+             visited instructions (unrolled)  143208267
+             visited instructions (static)    59
+             
+           
+[checkct:result] Program status is : insecure (3600.065)
+[checkct:info] 3182400 visited paths covering 59 instructions
+[checkct:info] 9547223 / 9547224 control flow checks pass
+[checkct:info] 133661055 / 133661055 memory access checks pass

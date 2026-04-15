@@ -1,0 +1,1 @@
+{"max_rss": 152144, "elapsed_time": 3.247757, "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-sbox.yaml --target build/ctexamples-sbox"}

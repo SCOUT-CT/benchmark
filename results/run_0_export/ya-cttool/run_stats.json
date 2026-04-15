@@ -1,0 +1,67 @@
+{
+  "tinyaes-aes_encrypt": {
+    "elapsed_time": 29.97349,
+    "max_rss": 282080,
+    "command": "/usr/local/bin/ya-cttool full --config config/tinyaes-aes_encrypt.yaml --target build/tinyaes-aes_encrypt"
+  },
+  "ctexamples-math_multct": {
+    "elapsed_time": 2.349326,
+    "max_rss": 149120,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_multct.yaml --target build/ctexamples-math_multct"
+  },
+  "ctexamples-math_multnonct1": {
+    "elapsed_time": 13.793446000000001,
+    "max_rss": 191088,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_multnonct1.yaml --target build/ctexamples-math_multnonct1"
+  },
+  "ctexamples-overapproximation": {
+    "elapsed_time": 2.936977,
+    "max_rss": 152068,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-overapproximation.yaml --target build/ctexamples-overapproximation"
+  },
+  "ctexamples-passwordnonct": {
+    "elapsed_time": 5.466397,
+    "max_rss": 195156,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-passwordnonct.yaml --target build/ctexamples-passwordnonct"
+  },
+  "ctexamples-math_sqmct": {
+    "elapsed_time": 3.275526,
+    "max_rss": 161468,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_sqmct.yaml --target build/ctexamples-math_sqmct"
+  },
+  "ctexamples-sbox": {
+    "elapsed_time": 3.247757,
+    "max_rss": 152144,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-sbox.yaml --target build/ctexamples-sbox"
+  },
+  "hydrogen-sign": {
+    "elapsed_time": 2817.584203,
+    "max_rss": 12376364,
+    "command": "/usr/local/bin/ya-cttool full --config config/hydrogen-sign.yaml --target build/hydrogen-sign"
+  },
+  "ctexamples-passwordct": {
+    "elapsed_time": 3.1799,
+    "max_rss": 151328,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-passwordct.yaml --target build/ctexamples-passwordct"
+  },
+  "bearssl-aes_ct_cbcenc": {
+    "elapsed_time": 28.393728,
+    "max_rss": 257684,
+    "command": "/usr/local/bin/ya-cttool full --config config/bearssl-aes_ct_cbcenc.yaml --target build/bearssl-aes_ct_cbcenc"
+  },
+  "ctexamples-math_sqmnonct": {
+    "elapsed_time": 10.841538,
+    "max_rss": 180864,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_sqmnonct.yaml --target build/ctexamples-math_sqmnonct"
+  },
+  "ctexamples-math_multnonct3": {
+    "elapsed_time": 5.5716030000000005,
+    "max_rss": 166756,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_multnonct3.yaml --target build/ctexamples-math_multnonct3"
+  },
+  "ctexamples-math_multnonct2": {
+    "elapsed_time": 8.671392,
+    "max_rss": 175372,
+    "command": "/usr/local/bin/ya-cttool full --config config/ctexamples-math_multnonct2.yaml --target build/ctexamples-math_multnonct2"
+  }
+}

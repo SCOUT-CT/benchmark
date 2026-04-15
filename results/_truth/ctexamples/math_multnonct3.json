@@ -1,0 +1,11 @@
+{
+    "benchmark": "ctexamples-math_multnonct3",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "math_op.c",
+            "line": 81,
+            "type": "branching"
+        }
+    ]
+}

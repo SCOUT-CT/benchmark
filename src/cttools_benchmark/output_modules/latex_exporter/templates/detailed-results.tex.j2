@@ -1,0 +1,40 @@
+\centering
+\begin{xltabular}{\linewidth}{l Y Y Y}
+\caption{ {{ caption | latex }} } \label{ {{ label }} } \\
+
+\toprule
+\textbf{Benchmark} & \textbf{Source File} & \textbf{Line No} & \textbf{Confidence} \\
+\midrule
+\endfirsthead
+
+\caption[]{ {{ caption | latex }} (continued)} \\
+\toprule
+\textbf{Benchmark} & \textbf{Source File} & \textbf{Line No} & \textbf{Confidence} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{Continued on next page}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+{% for bench, results in items.items() %}
+    {% if results|length == 0 %}
+        {{ bench | latex }} & -- & -- & -- \\
+    {% else %}
+        {% for r in results %}
+            {% if loop.first %}
+                {{ bench | latex }} & {{ r.file | latex }} & {{ r.line }} {% if r.nb_occ > 1 %} ({{ r.nb_occ }}) {% endif %} & {{ r.color | latex }} \\
+            {% else %}
+                                  & {{ r.file | latex }} & {{ r.line }} {% if r.nb_occ > 1 %} ({{ r.nb_occ }}) {% endif %} & {{ r.color | latex }} \\
+            {% endif %}
+        {% endfor %}
+    {% endif %}
+    {% if not loop.last %}
+    \midrule
+    {% endif %}
+{% endfor %}
+
+\end{xltabular}

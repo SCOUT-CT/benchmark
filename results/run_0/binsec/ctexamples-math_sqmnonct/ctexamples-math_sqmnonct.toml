@@ -1,0 +1,23 @@
+["CT report"."Insecurity models".0x00401929.public]
+n = ["0x00010000"]
+public = ["0x0f8a5b77"]
+rbp = ["0x00000000113a4c5f"]
+rdi = ["0x0000000007ea8289"]
+rsi = ["0x000000003ef11a5e"]
+["CT report"."Insecurity models".0x00401929.secret1]
+secret = ["0x1c65364f"]
+["CT report"."Insecurity models".0x00401929.secret2]
+secret = ["0x00000000"]
+["CT report"."Instructions status"]
+insecure = ["0x00401929"]
+unknown = []
+[Exploration]
+branches = 7015565
+completed_paths = 56927
+failed_asserts = 0
+instructions = 43175076
+max_depth = 1287
+paths = 56948
+total_asserts = 0
+unique_insts = 105
+unknown_paths = 0

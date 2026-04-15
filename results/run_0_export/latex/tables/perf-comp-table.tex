@@ -1,0 +1,92 @@
+\begin{table}
+    \centering
+    % Column layout:
+    % - First column: l
+    % - For each tool: Y Y (T, M), with a G gap between tool groups
+    \begin{tabularx}{\linewidth}{l
+            YY G 
+            YY G 
+            YY
+}
+        \toprule
+        % Top header row: tool names over two columns each
+        & \multicolumn{2}{c}{ Binsec }
+&\multicolumn{2}{c}{ Microwalk }
+&\multicolumn{2}{c}{ Atlas }
+ \\
+        % Underline the entire block of tool columns:
+        \cmidrule(lr){2-7}
+        % Second header row: T / M pairs
+        \textbf{Benchmark}
+& \textbf{T} & \textbf{M}& \textbf{T} & \textbf{M}& \textbf{T} & \textbf{M} \\
+        \midrule
+bearssl-aes\_ct\_cbcenc
+& 753.32
+            & 545.2& 12.25
+            & 89.9& 28.39
+            & 251.6 \\
+ctexamples-math\_multct
+& 0.12
+            & 55.5& 3.66
+            & 79.7& 2.35
+            & 145.6 \\
+ctexamples-math\_multnonct1
+& 3599.65
+            & 67.3& 4.30
+            & 93.3& 13.79
+            & 186.6 \\
+ctexamples-math\_multnonct2
+& 3599.77
+            & 66.4& 4.24
+            & 86.8& 8.67
+            & 171.3 \\
+ctexamples-math\_multnonct3
+& 3599.85
+            & 66.6& 3.69
+            & 87.3& 5.57
+            & 162.8 \\
+ctexamples-math\_sqmct
+& 0.12
+            & 57.2& 4.00
+            & 80.9& 3.28
+            & 157.7 \\
+ctexamples-math\_sqmnonct
+& 3599.75
+            & 69.6& 4.22
+            & 92.3& 10.84
+            & 176.6 \\
+ctexamples-overapproximation
+& 56.55
+            & 208.0& 1.49
+            & 71.9& 2.94
+            & 148.5 \\
+ctexamples-passwordct
+& 0.12
+            & 55.7& 2.72
+            & 66.4& 3.18
+            & 147.8 \\
+ctexamples-passwordnonct
+& 0.14
+            & 57.5& 2.71
+            & 65.8& 5.47
+            & 190.6 \\
+ctexamples-sbox
+& 0.11
+            & 56.9& 3.09
+            & 78.7& 3.25
+            & 148.6 \\
+hydrogen-sign
+& 165.87
+            & 655.8& 3.07
+            & 78.9& 2817.58
+            & 12086.3 \\
+tinyaes-aes\_encrypt
+& 50.59
+            & 323.4& 7.81
+            & 92.4& 29.97
+            & 275.5 \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Benchmark comparison across tools. \textbf{T}: runtime in seconds. \textbf{M}: peak resident set size (MiB).}
+    \label{tab:tools}
+\end{table}

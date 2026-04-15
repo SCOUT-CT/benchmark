@@ -1,0 +1,22 @@
+["CT report"."Insecurity models".0x00401b82.public]
+public = ["0x3addee6e"]
+rbp = ["0x000000000408c321"]
+rdi = ["0x00000000132851c9"]
+rsi = ["0x0000000018578a4c"]
+["CT report"."Insecurity models".0x00401b82.secret1]
+secret = ["0x1c65364f"]
+["CT report"."Insecurity models".0x00401b82.secret2]
+secret = ["0x00000000"]
+["CT report"."Instructions status"]
+insecure = ["0x00401b82"]
+unknown = []
+[Exploration]
+branches = 12729646
+completed_paths = 3182400
+failed_asserts = 0
+instructions = 143208267
+max_depth = 402
+paths = 3182423
+total_asserts = 0
+unique_insts = 59
+unknown_paths = 0

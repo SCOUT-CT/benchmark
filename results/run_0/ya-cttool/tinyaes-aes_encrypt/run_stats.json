@@ -1,0 +1,1 @@
+{"max_rss": 282080, "elapsed_time": 29.97349, "command": "/usr/local/bin/ya-cttool full --config config/tinyaes-aes_encrypt.yaml --target build/tinyaes-aes_encrypt"}

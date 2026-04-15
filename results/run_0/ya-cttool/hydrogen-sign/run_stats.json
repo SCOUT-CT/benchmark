@@ -1,0 +1,1 @@
+{"max_rss": 12376364, "elapsed_time": 2817.584203, "command": "/usr/local/bin/ya-cttool full --config config/hydrogen-sign.yaml --target build/hydrogen-sign"}

@@ -1,0 +1,1 @@
+{"max_rss": 71292, "elapsed_time": 3599.747286, "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-math_sqmnonct/ctexamples-math_sqmnonct.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-math_sqm.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-math_sqmnonct"}

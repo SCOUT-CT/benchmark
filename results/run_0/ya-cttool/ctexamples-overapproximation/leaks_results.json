@@ -1,0 +1,38 @@
+[
+    {
+        "binary_file": "build/ctexamples-overapproximation",
+        "binary_address": "0x14a6",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "utils.c",
+            "line": 62,
+            "fullpath": "",
+            "funcname": "overapproximation"
+        }
+    },
+    {
+        "binary_file": "build/ctexamples-overapproximation",
+        "binary_address": "0x14c8",
+        "type": "memory",
+        "color": "red",
+        "source": {
+            "file": "utils.c",
+            "line": 64,
+            "fullpath": "",
+            "funcname": "overapproximation"
+        }
+    },
+    {
+        "binary_file": "build/ctexamples-overapproximation",
+        "binary_address": "0x14fc",
+        "type": "memory",
+        "color": "orange",
+        "source": {
+            "file": "utils.c",
+            "line": 71,
+            "fullpath": "",
+            "funcname": "overapproximation"
+        }
+    }
+]

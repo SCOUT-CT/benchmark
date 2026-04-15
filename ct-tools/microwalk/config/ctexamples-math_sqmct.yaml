@@ -1,0 +1,9 @@
+# Configuration preprocessor section (optional)
+base-file: config.yaml
+---
+testcase:
+  module: random
+  module-options:
+    length: 4
+    amount: 200
+    output-directory: $$$TESTCASE_DIRECTORY$$$

@@ -1,0 +1,13 @@
+Target: build/bearssl-aes_ct_cbcenc
+Running target bearssl-aes_ct_cbcenc...
+00:00:00 [info] Enabling process monitor
+00:00:00 [info] Start testcase thread -> pipeline start
+00:00:11 [info] Pipeline completed, executing final analysis steps
+00:00:11 [info] [analyze:cfl] Running control flow leakage analysis
+00:00:11 [info] [analyze:cfl] Control flow leakage analysis completed, writing results
+00:00:11 [info] [analyze:cfl] Writing analysis result
+00:00:11 [rslt] [analyze:cfl] Total number of leakages: 0
+00:00:11 [rslt] [analyze:cfl] Unique leaking instructions: 0
+00:00:12 [info] [monitor] Maximum private memory size: 188952576 bytes (180.199 MB)
+00:00:12 [info] Program completed.
+Running target bearssl-aes_ct_cbcenc successful.

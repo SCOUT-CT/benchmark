@@ -1,0 +1,8 @@
+min_consolidation_threshold: 8
+max_consolidation_threshold: 8
+source_code_dirs:
+  - /bench-libs/ctexamples
+  - targets/ct-examples
+hooks:
+  plugin: ""
+  symbol_names: []

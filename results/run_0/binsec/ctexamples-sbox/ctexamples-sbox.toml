@@ -1,0 +1,19 @@
+["CT report"."Insecurity models".0x004018cd.public]
+rbp = ["0x000000000cc18a26"]
+["CT report"."Insecurity models".0x004018cd.secret1]
+buff = ["0x00000000000000000000000013ab0876"]
+["CT report"."Insecurity models".0x004018cd.secret2]
+buff = ["0x03059d114aa3d662872c042ba535d68d"]
+["CT report"."Instructions status"]
+insecure = ["0x004018cd"]
+unknown = []
+[Exploration]
+branches = 27
+completed_paths = 0
+failed_asserts = 0
+instructions = 449
+max_depth = 449
+paths = 4
+total_asserts = 0
+unique_insts = 49
+unknown_paths = 4

@@ -1,0 +1,3 @@
+Analyzing build/ctexamples-passwordct...
+Analyzed of ctexamples-passwordct ended without error.
+Results saved for ctexamples-passwordct.

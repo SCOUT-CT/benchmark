@@ -1,0 +1,3 @@
+Trying to perform analysis with consolidation threshold 32
+CFG has 61 nodes and 70 edges
+No memory write with tainted address, and no orange CC violation

@@ -1,0 +1,7 @@
+ARG UID=1000
+FROM alpine:3.22.1
+ARG UID
+RUN apk update && apk add build-base bash
+RUN adduser -D -u ${UID} cttbench
+USER cttbench
+WORKDIR /home/cttbench

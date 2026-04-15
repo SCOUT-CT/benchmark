@@ -1,0 +1,1 @@
+{"max_rss": 58236, "elapsed_time": 0.11056599999999998, "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/ctexamples-sbox/ctexamples-sbox.toml -sse-depth 20000 -sse-script config/checkct/ctexamples-sbox.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/ctexamples-sbox"}

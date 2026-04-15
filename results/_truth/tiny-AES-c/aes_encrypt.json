@@ -1,0 +1,31 @@
+{
+    "benchmark": "tinyaes-aes_encrypt",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "aes.c",
+            "line": 191,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes.c",
+            "line": 192,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes.c",
+            "line": 193,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes.c",
+            "line": 194,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes.c",
+            "line": 258,
+            "type": "memory"
+        }
+    ]
+}

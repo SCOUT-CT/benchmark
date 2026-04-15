@@ -1,0 +1,76 @@
+constants:
+  BIN_PATH: $$CONFIG_PATH$$/../build
+  TARGET_PATH: $$BIN_PATH$$/$$$TARGET_NAME$$$
+  LIBRARY_PATH: $$CONFIG_PATH$$/../..
+  WORK_DIR: $$$WORK_DIR$$$/$$$TARGET_NAME$$$
+  LIB_NAME: libexample
+
+---
+
+general:
+  logger:
+    log-level: info
+    file: $$WORK_DIR$$/work/log.txt
+  monitor:
+    enable: true
+    sample-rate: 50
+
+testcase:
+  module: random
+  module-options:
+    length: 16
+    amount: 13
+    output-directory: $$$TESTCASE_DIRECTORY$$$
+
+trace:
+  module: pin
+  module-options:
+    output-directory: $$WORK_DIR$$/work/traces
+    pin-tool-path: $$$PINTOOL$$$
+    pin-path: $$$PIN_PATH$$$/pin
+    wrapper-path: $$TARGET_PATH$$
+    environment:
+      LD_LIBRARY_PATH: /run/bench-libs/ct-examples
+    images:
+      - $$$TARGET_NAME$$$
+      - $$LIB_NAME$$.so
+  options:
+    input-buffer-size: 4
+
+preprocess:
+  module: pin
+  module-options:
+    output-directory: $$WORK_DIR$$/work/traces
+    store-traces: true
+    keep-raw-traces: false
+  options:
+    input-buffer-size: 2
+    max-parallel-threads: 4
+
+analysis:
+  modules:
+    - module: dump
+      module-options:
+        output-directory: $$WORK_DIR$$/persist/results
+        map-files:
+          - $$TARGET_PATH$$.map
+          - $$LIB_NAME$$.so.map
+    - module: control-flow-leakage
+      module-options:
+        output-directory: $$WORK_DIR$$/persist/results
+        map-files:
+          - $$TARGET_PATH$$.map
+          - $$LIB_NAME$$.so.map
+        dump-call-tree: false
+        include-testcases-in-call-stacks: false
+    # - module: call-stack-memory-access-trace-leakage
+    #   module-options:
+    #     output-directory: $$WORK_DIR$$/persist/results
+    #     output-format: csv
+    #     map-files:
+    #       - $$TARGET_PATH$$.map
+    #       - $$LIB_NAME$$.map
+
+  options:
+    input-buffer-size: 1
+    max-parallel-threads: 1

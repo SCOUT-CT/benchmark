@@ -1,0 +1,3 @@
+Analyzing build/ctexamples-math_multnonct3...
+Analyzed of ctexamples-math_multnonct3 ended without error.
+Results saved for ctexamples-math_multnonct3.

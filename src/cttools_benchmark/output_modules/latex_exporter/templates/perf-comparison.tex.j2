@@ -1,0 +1,39 @@
+\begin{table}
+    \centering
+    % Column layout:
+    % - First column: l
+    % - For each tool: Y Y (T, M), with a G gap between tool groups
+    \begin{tabularx}{\linewidth}{l
+        {% for tool in tools -%}
+            {% if not loop.last %}
+            YY G 
+            {% else %}
+            YY
+            {% endif %}
+        {%- endfor %}}
+        \toprule
+        % Top header row: tool names over two columns each
+        & {% for tool in tools -%}
+            \multicolumn{2}{c}{ {{ tool | latex }} }
+            {% if not loop.last %}&{% endif %}
+          {%- endfor %} \\
+        % Underline the entire block of tool columns:
+        \cmidrule(lr){2-{{ tools|length*2 + 1 }}}
+        % Second header row: T / M pairs
+        \textbf{Benchmark}
+        {% for tool in tools -%}
+            & \textbf{T} & \textbf{M}
+        {%- endfor %} \\
+        \midrule
+{% for bench, row in rows.items() -%}
+        {{ bench | latex }}
+        {% for tool in tools -%}
+            & {{ row[tool].T if row.get(tool) else "--" }}
+            & {{ row[tool].M if row.get(tool) else "--" }}
+        {%- endfor %} \\
+{% endfor %}
+        \bottomrule
+    \end{tabularx}
+    \caption{Benchmark comparison across tools. \textbf{T}: runtime in seconds. \textbf{M}: peak resident set size (MiB).}
+    \label{tab:tools}
+\end{table}

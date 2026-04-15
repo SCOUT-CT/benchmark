@@ -1,0 +1,384 @@
+[
+  {
+    "benchmark": "tinyaes-aes_encrypt",
+    "metrics": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+    },
+    "tp": [
+      {
+        "binary_file": "tinyaes-aes_encrypt",
+        "binary_address": "0x401934",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes.c",
+          "line": 191,
+          "fullpath": "bench-libs/tiny-AES-c/aes.c",
+          "funcname": "KeyExpansion"
+        }
+      },
+      {
+        "binary_file": "tinyaes-aes_encrypt",
+        "binary_address": "0x401940",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes.c",
+          "line": 194,
+          "fullpath": "bench-libs/tiny-AES-c/aes.c",
+          "funcname": "KeyExpansion"
+        }
+      },
+      {
+        "binary_file": "tinyaes-aes_encrypt",
+        "binary_address": "0x4019fa",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes.c",
+          "line": 258,
+          "fullpath": "bench-libs/tiny-AES-c/aes.c",
+          "funcname": "Cipher"
+        }
+      },
+      {
+        "binary_file": "tinyaes-aes_encrypt",
+        "binary_address": "0x40193c",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes.c",
+          "line": 193,
+          "fullpath": "bench-libs/tiny-AES-c/aes.c",
+          "funcname": "KeyExpansion"
+        }
+      },
+      {
+        "binary_file": "tinyaes-aes_encrypt",
+        "binary_address": "0x401938",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes.c",
+          "line": 192,
+          "fullpath": "bench-libs/tiny-AES-c/aes.c",
+          "funcname": "KeyExpansion"
+        }
+      }
+    ],
+    "fp": [
+      {
+        "binary_file": "tinyaes-aes_encrypt",
+        "binary_address": "0x4018d4",
+        "type": "memory",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes_encrypt.c",
+          "line": 21,
+          "fullpath": "/home/cttbench/build/binsec/targets/tiny-AES-c/aes_encrypt.c",
+          "funcname": "main"
+        }
+      }
+    ],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-math_multct",
+    "metrics": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-math_multnonct1",
+    "metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-math_multnonct1",
+        "binary_address": "0x401923",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "math_op.c",
+          "line": 9,
+          "fullpath": "bench-libs/ctexamples/src/math/math_op.c",
+          "funcname": "count_effective_bits"
+        }
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "source_file": "math_op.c",
+        "line": 21
+      }
+    ]
+  },
+  {
+    "benchmark": "ctexamples-overapproximation",
+    "metrics": {
+      "tp": 3,
+      "fp": 2,
+      "fn": 0
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-overapproximation",
+        "binary_address": "0x401b9f",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "utils.c",
+          "line": 62,
+          "fullpath": "bench-libs/ctexamples/src/utils/utils.c",
+          "funcname": "overapproximation"
+        }
+      },
+      {
+        "binary_file": "ctexamples-overapproximation",
+        "binary_address": "0x401bc1",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "utils.c",
+          "line": 64,
+          "fullpath": "bench-libs/ctexamples/src/utils/utils.c",
+          "funcname": "overapproximation"
+        }
+      },
+      {
+        "binary_file": "ctexamples-overapproximation",
+        "binary_address": "0x401bf5",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "utils.c",
+          "line": 71,
+          "fullpath": "bench-libs/ctexamples/src/utils/utils.c",
+          "funcname": "overapproximation"
+        }
+      }
+    ],
+    "fp": [
+      {
+        "binary_file": "ctexamples-overapproximation",
+        "binary_address": "0x401c11",
+        "type": "memory",
+        "confidence": "not proven",
+        "source": {
+          "file": "utils.c",
+          "line": 72,
+          "fullpath": "bench-libs/ctexamples/src/utils/utils.c",
+          "funcname": "overapproximation"
+        }
+      },
+      {
+        "binary_file": "ctexamples-overapproximation",
+        "binary_address": "0x4011ca",
+        "type": "memory",
+        "confidence": "not proven",
+        "source": null
+      }
+    ],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-passwordnonct",
+    "metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-passwordnonct",
+        "binary_address": "0x401983",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "check_password.c",
+          "line": 14,
+          "fullpath": "bench-libs/ctexamples/src/check_password/check_password.c",
+          "funcname": "check_password_nonct"
+        }
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-math_sqmct",
+    "metrics": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-sbox",
+    "metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-sbox",
+        "binary_address": "0x4018cd",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "sbox.c",
+          "line": 10,
+          "fullpath": "bench-libs/ctexamples/src/sbox/sbox.c",
+          "funcname": "sbox_substitute"
+        }
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "hydrogen-sign",
+    "metrics": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-passwordct",
+    "metrics": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "bearssl-aes_ct_cbcenc",
+    "metrics": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    "tp": [],
+    "fp": [
+      {
+        "binary_file": "bearssl-aes_ct_cbcenc",
+        "binary_address": "0x4021aa",
+        "type": "memory",
+        "confidence": "not proven",
+        "source": {
+          "file": "aes_ct.c",
+          "line": 253,
+          "fullpath": "bench-libs/BearSSL/src/symcipher/aes_ct.c",
+          "funcname": "sub_word"
+        }
+      },
+      {
+        "binary_file": "bearssl-aes_ct_cbcenc",
+        "binary_address": "0x4011ca",
+        "type": "memory",
+        "confidence": "not proven",
+        "source": null
+      }
+    ],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-math_sqmnonct",
+    "metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-math_sqmnonct",
+        "binary_address": "0x401929",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "math_op.c",
+          "line": 9,
+          "fullpath": "bench-libs/ctexamples/src/math/math_op.c",
+          "funcname": "count_effective_bits"
+        }
+      }
+    ],
+    "fp": [],
+    "fn": [
+      {
+        "source_file": "math_op.c",
+        "line": 59
+      }
+    ]
+  },
+  {
+    "benchmark": "ctexamples-math_multnonct3",
+    "metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-math_multnonct3",
+        "binary_address": "0x401b82",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "math_op.c",
+          "line": 81,
+          "fullpath": "bench-libs/ctexamples/src/math/math_op.c",
+          "funcname": "binary_mult_nonct_3"
+        }
+      }
+    ],
+    "fp": [],
+    "fn": []
+  },
+  {
+    "benchmark": "ctexamples-math_multnonct2",
+    "metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "tp": [
+      {
+        "binary_file": "ctexamples-math_multnonct2",
+        "binary_address": "0x401923",
+        "type": "branching",
+        "confidence": "not proven",
+        "source": {
+          "file": "math_op.c",
+          "line": 9,
+          "fullpath": "bench-libs/ctexamples/src/math/math_op.c",
+          "funcname": "count_effective_bits"
+        }
+      }
+    ],
+    "fp": [],
+    "fn": []
+  }
+]

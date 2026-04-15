@@ -1,0 +1,11 @@
+Trying to perform analysis with consolidation threshold 8
+CFG has 140 nodes and 229 edges
+Trying to perform analysis with consolidation threshold 16
+CFG has 140 nodes and 229 edges
+Trying to perform analysis with consolidation threshold 32
+CFG has 140 nodes and 229 edges
+Trying to perform analysis with consolidation threshold 64
+CFG has 140 nodes and 229 edges
+Trying to perform analysis with consolidation threshold 128
+CFG has 140 nodes and 229 edges
+No memory write with tainted address, and no orange CC violation

@@ -1,0 +1,14 @@
+[
+    {
+        "binary_file": "build/ctexamples-math_multnonct3",
+        "binary_address": "0x1474",
+        "type": "branching",
+        "color": "red",
+        "source": {
+            "file": "math_op.c",
+            "line": 81,
+            "fullpath": "",
+            "funcname": "binary_mult_nonct_3"
+        }
+    }
+]

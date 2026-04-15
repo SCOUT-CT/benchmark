@@ -1,0 +1,3 @@
+Analyzing build/ctexamples-sbox...
+Analyzed of ctexamples-sbox ended without error.
+Results saved for ctexamples-sbox.

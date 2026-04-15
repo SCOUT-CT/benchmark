@@ -1,0 +1,3 @@
+checkct_stats_file: bearssl-aes_ct_cbcdec.toml
+sse_depth: 20000
+sse_script: checkct/bearssl-aes_ct_cbcenc.cfg

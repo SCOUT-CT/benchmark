@@ -1,0 +1,5 @@
+Analyzing build/hydrogen-sign...
+bin_path: build/hydrogen-sign
+config_path: config/hydrogen-sign.yaml
+Analyzed of hydrogen-sign ended without error.
+Results saved for hydrogen-sign.

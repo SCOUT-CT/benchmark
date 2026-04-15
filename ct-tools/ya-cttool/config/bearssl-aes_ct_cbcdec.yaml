@@ -1,0 +1,8 @@
+min_consolidation_threshold: 20000
+max_consolidation_threshold: 50000
+source_code_dirs:
+  - /bench-libs/BearSSL
+  - targets/bearssl
+hooks:
+  plugin: ""
+  symbol_names: []

@@ -1,0 +1,31 @@
+{
+    "benchmark": "bearssl-aes_small_cbcenc",
+    "analysis_status": "insecure",
+    "results": [
+        {
+            "source_file": "aes_common.c",
+            "line": 63,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 64,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 65,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_common.c",
+            "line": 66,
+            "type": "memory"
+        },
+        {
+            "source_file": "aes_small_enc.c",
+            "line": 51,
+            "type": "memory"
+        }
+    ]
+}   

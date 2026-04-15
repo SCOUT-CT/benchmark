@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-math_multnonct1...
+bin_path: build/ctexamples-math_multnonct1
+config_path: config/ctexamples-math_multnonct1.yaml
+Analyzed of ctexamples-math_multnonct1 ended without error.
+Results saved for ctexamples-math_multnonct1.

@@ -1,0 +1,25 @@
+\begin{table}
+    \centering
+    \begin{tabularx}{\linewidth}{l Y Y Y Y Y}
+        \toprule
+        \textbf{Benchmark} & \textbf{\#V} & \textbf{T} & \textbf{M} & \textbf{S} & \textbf{GtS} \\
+        \midrule
+bearssl-aes\_ct\_cbcenc & 2 & 753.32 & 545.2 MiB & unknown & secure\\
+ctexamples-math\_multct & 0 & 0.12 & 55.5 MiB & secure & secure\\
+ctexamples-math\_multnonct1 & 1 & 3599.65 & 67.3 MiB & unknown & insecure\\
+ctexamples-math\_multnonct2 & 1 & 3599.77 & 66.4 MiB & unknown & insecure\\
+ctexamples-math\_multnonct3 & 1 & 3599.85 & 66.6 MiB & unknown & insecure\\
+ctexamples-math\_sqmct & 0 & 0.12 & 57.2 MiB & secure & secure\\
+ctexamples-math\_sqmnonct & 1 & 3599.75 & 69.6 MiB & unknown & insecure\\
+ctexamples-overapproximation & 5 & 56.55 & 208.0 MiB & unknown & insecure\\
+ctexamples-passwordct & 0 & 0.12 & 55.7 MiB & secure & secure\\
+ctexamples-passwordnonct & 1 & 0.14 & 57.5 MiB & unknown & insecure\\
+ctexamples-sbox & 1 & 0.11 & 56.9 MiB & unknown & insecure\\
+hydrogen-sign & 0 & 165.87 & 655.8 MiB & unknown & secure\\
+tinyaes-aes\_encrypt & 6 & 50.59 & 323.4 MiB & unknown & insecure\\
+        \bottomrule
+    \end{tabularx}
+    \caption{ Binsec : Summary of the results with performance indicators. \textbf{\#V}: Number of reported vulnerabilites, 
+    \textbf{T}: Analysis time in seconds, \textbf{M}: Peak resident set size, \textbf{S}: End analysis status, \textbf{GtS}: Ground truth end analysis status}
+    \label{tab:binsec-res-summ}
+\end{table}

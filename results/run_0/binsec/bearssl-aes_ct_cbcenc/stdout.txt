@@ -1,0 +1,34 @@
+[checkct:result] Instruction 0x004021aa has control flow leak (0.485s)
+[checkct:result] Instruction 0x004011ca has control flow leak (1.312s)
+[sse:info] Empty path worklist: halting ...
+[sse:info] SMT queries
+             Preprocessing simplifications
+               total          878
+               true           634
+               false          142
+               constant enum  102
+             
+             Satisfiability queries
+               total          282
+               sat            200
+               unsat          78
+               unknown        4
+               time           752.14
+               average        2.67
+             
+           Exploration
+             total paths                      223
+             completed/cut paths              0
+             pending paths                    0
+             stale paths                      223
+             failed assertions                0
+             branching points                 1071
+             max path depth                   6044
+             visited instructions (unrolled)  10356
+             visited instructions (static)    830
+             
+           
+[checkct:result] Program status is : insecure (753.352)
+[checkct:info] 0 visited path covering 830 instructions
+[checkct:info] 1053 / 1055 control flow checks pass
+[checkct:info] 4401 / 4401 memory access checks pass

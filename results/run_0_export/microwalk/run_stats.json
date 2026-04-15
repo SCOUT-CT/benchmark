@@ -1,0 +1,67 @@
+{
+  "tinyaes-aes_encrypt": {
+    "elapsed_time": 7.81,
+    "max_rss": 94660,
+    "command": ""
+  },
+  "ctexamples-math_multct": {
+    "elapsed_time": 3.66,
+    "max_rss": 81576,
+    "command": ""
+  },
+  "ctexamples-math_multnonct1": {
+    "elapsed_time": 4.3,
+    "max_rss": 95532,
+    "command": ""
+  },
+  "ctexamples-overapproximation": {
+    "elapsed_time": 1.49,
+    "max_rss": 73624,
+    "command": ""
+  },
+  "ctexamples-passwordnonct": {
+    "elapsed_time": 2.71,
+    "max_rss": 67352,
+    "command": ""
+  },
+  "ctexamples-math_sqmct": {
+    "elapsed_time": 4.0,
+    "max_rss": 82856,
+    "command": ""
+  },
+  "ctexamples-sbox": {
+    "elapsed_time": 3.09,
+    "max_rss": 80544,
+    "command": ""
+  },
+  "hydrogen-sign": {
+    "elapsed_time": 3.07,
+    "max_rss": 80756,
+    "command": ""
+  },
+  "ctexamples-passwordct": {
+    "elapsed_time": 2.72,
+    "max_rss": 68008,
+    "command": ""
+  },
+  "bearssl-aes_ct_cbcenc": {
+    "elapsed_time": 12.25,
+    "max_rss": 92076,
+    "command": ""
+  },
+  "ctexamples-math_sqmnonct": {
+    "elapsed_time": 4.22,
+    "max_rss": 94512,
+    "command": ""
+  },
+  "ctexamples-math_multnonct3": {
+    "elapsed_time": 3.69,
+    "max_rss": 89404,
+    "command": ""
+  },
+  "ctexamples-math_multnonct2": {
+    "elapsed_time": 4.24,
+    "max_rss": 88844,
+    "command": ""
+  }
+}

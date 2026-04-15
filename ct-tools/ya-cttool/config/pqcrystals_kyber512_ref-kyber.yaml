@@ -1,0 +1,8 @@
+min_consolidation_threshold: 8192
+max_consolidation_threshold: 10000
+source_code_dirs:
+  - /bench-libs/kyber/ref
+  - targets/pqcystal
+hooks:
+  plugin: ""
+  symbol_names: []

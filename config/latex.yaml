@@ -1,0 +1,8 @@
+docker:
+    dockerfile: Dockerfile.latex
+    build_ctx: docker
+    image: cttbench-latex
+    working_dir: /home/cttbench/latex
+    volumes: 
+      - src: .
+        dst: /home/cttbench/latex

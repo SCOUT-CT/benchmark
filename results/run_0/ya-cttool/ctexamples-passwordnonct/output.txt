@@ -1,0 +1,5 @@
+Analyzing build/ctexamples-passwordnonct...
+bin_path: build/ctexamples-passwordnonct
+config_path: config/ctexamples-passwordnonct.yaml
+Analyzed of ctexamples-passwordnonct ended without error.
+Results saved for ctexamples-passwordnonct.

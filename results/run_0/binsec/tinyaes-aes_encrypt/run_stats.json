@@ -1,0 +1,1 @@
+{"max_rss": 331188, "elapsed_time": 50.592372, "command": "/opt/opam/default/bin/binsec -sse -checkct -checkct-stats-file results/tinyaes-aes_encrypt/tinyaes-aes_encrypt.toml -sse-depth 20000 -sse-script config/checkct/tinyaes-aes_encrypt.cfg -sse-timeout 3600 -sse-jump-enum 3 -fml-solver-timeout 30 build/tinyaes-aes_encrypt"}

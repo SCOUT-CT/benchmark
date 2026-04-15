@@ -1,0 +1,3 @@
+Analyzing build/ctexamples-math_multct...
+Analyzed of ctexamples-math_multct ended without error.
+Results saved for ctexamples-math_multct.

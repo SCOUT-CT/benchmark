@@ -1,0 +1,22 @@
+# syntax=docker/dockerfile:1
+ARG UID
+ARG DEBIAN_FRONTEND=noninteractive
+FROM ubuntu:24.04
+ARG UID
+ARG DEBIAN_FRONTEND
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends build-essential bash ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+
+# Remove default 'ubuntu' user if present
+RUN if getent passwd ubuntu >/dev/null 2>&1; then userdel -r ubuntu || true; fi
+
+RUN useradd -m -u ${UID} cttbench
+
+WORKDIR /home/cttbench
+
+USER cttbench
+SHELL ["/bin/bash", "-lc"]
+
+CMD ["bash"]
