@@ -1,0 +1,12 @@
+[submodule "bench-libs/BearSSL"]
+	path = bench-libs/BearSSL
+	url = https://www.bearssl.org/git/BearSSL
+[submodule "bench-libs/kyber"]
+	path = bench-libs/kyber
+	url = https://github.com/pq-crystals/kyber.git
+[submodule "bench-libs/libhydrogen"]
+	path = bench-libs/libhydrogen
+	url = git@github.com:jedisct1/libhydrogen.git
+[submodule "bench-libs/tiny-AES-c"]
+	path = bench-libs/tiny-AES-c
+	url = git@github.com:kokke/tiny-AES-c.git
