@@ -3,7 +3,7 @@
 #include "randombytes.h"
 #include <stddef.h>
 #include <stdint.h>
-
+#include <stdlib.h>
 
 // uint8_t pk[CRYPTO_PUBLICKEYBYTES];
 uint8_t sk[CRYPTO_SECRETKEYBYTES];
@@ -33,6 +33,6 @@ int main(int argc, char *argv[]) {
 
   // exit(res);
   //
-  return 0;
+  exit(0);
 
 }

@@ -1,11 +1,11 @@
 import argparse
+import json
 import os
-from pathlib import Path
-import subprocess
 import resource
 import shutil
+import subprocess
 import sys
-import json
+from pathlib import Path
 
 from confz import BaseConfig, FileSource
 from pydantic import ValidationError
@@ -46,8 +46,9 @@ def main():
         printe(f"[ERROR] {bin_path} do not exist.")
         exit(1)
     binsec_path = shutil.which("binsec")
-    if binsec_path is None:
-        printe("[ERROR] binsec is not installed.")
+    make_coredump_path = shutil.which("coredump.sh")
+    if binsec_path is None or make_coredump_path is None:
+        printe("[ERROR] binsec or coredump.sh not installed.")
         exit(1)
 
     try:
@@ -64,6 +65,16 @@ def main():
     printe(f"Analyzing {args.target}...")
     target_res_dir = os.path.join(RESULTS_DIR, target)
     os.makedirs(target_res_dir, exist_ok=True)
+
+    printe(f"Generating coredump for {args.target}...")
+    coredump_path = os.path.join(target_res_dir, os.path.basename(bin_path) + ".core")
+    process = subprocess.run(
+        [make_coredump_path, coredump_path, bin_path], capture_output=True
+    )
+    if process.returncode != 0:
+        printe("make_coredump.sh returned with a non 0 exit code.")
+        exit(1)
+
     command = [
         binsec_path,
         "-sse",
@@ -80,7 +91,7 @@ def main():
         "3",
         "-fml-solver-timeout",
         "30",
-        bin_path,
+        coredump_path,
     ]
     command_str = " ".join(command)
     process = subprocess.run(
@@ -102,7 +113,10 @@ def main():
     with open(os.path.join(target_res_dir, "stderr.txt"), "w") as f:
         f.write(stderr)
     with open(os.path.join(target_res_dir, "run_stats.json"), "w") as f:
-        json.dump({"max_rss": max_rss, "elapsed_time": elapsed_time, "command": command_str}, f)
+        json.dump(
+            {"max_rss": max_rss, "elapsed_time": elapsed_time, "command": command_str},
+            f,
+        )
     printe(f"Results saved for {target}.")
 
 

@@ -1,4 +1,6 @@
 #include <stdio.h>
+#include <stdlib.h>
+
 #include "ctexamples.h"
 
 char secret;
@@ -9,5 +11,5 @@ int main(int argc, char **argv)
 
     overapproximation(secret, public);
 
-    return 0;
+    exit(0);
 }

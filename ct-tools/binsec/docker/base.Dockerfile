@@ -1,7 +1,7 @@
 ARG UID=1000
 ARG BINSEC_VERSION="0.10.1"
-FROM ubuntu:24.10
-LABEL org.opencontainers.image.source=https://github.com/ya-cttool/cttbench
+FROM ubuntu:24.04
+LABEL org.opencontainers.image.source=https://github.com/scout-ct/benchmark
 ARG UID
 ARG BINSEC_VERSION
 
@@ -10,7 +10,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl ca-certificates bash git build-essential m4 unzip bubblewrap ncurses-dev\
-    pkg-config rsync libgmp-dev xz-utils bzip2 python3 python3-venv \
+    pkg-config rsync libgmp-dev xz-utils bzip2 python3 python3-venv file elfutils gdb \
  && rm -rf /var/lib/apt/lists/*
 
 RUN curl -fsSL -o /usr/local/bin/opam \
@@ -41,3 +41,5 @@ RUN curl -L -O https://github.com/binsec/binsec/releases/download/${BINSEC_VERSI
 WORKDIR /tmp/binsec-${BINSEC_VERSION}
 
 RUN eval "$(opam env)" && make && make install
+
+COPY coredump.sh /usr/local/bin/

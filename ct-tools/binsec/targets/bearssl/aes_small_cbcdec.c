@@ -1,4 +1,5 @@
 #include <stdint.h>
+#include <stdlib.h>
 
 #include <bearssl.h>
 
@@ -13,14 +14,14 @@ uint8_t data[DATA_LEN] = {};
 uint8_t iv[AES_BLOCK_LEN] = {};
 
 int main(int argc, char* argv[]) {
-    
+
     br_aes_small_cbcdec_keys ctx;
-    
+
     br_aes_small_cbcdec_init(&ctx, key, KEY_LEN);
     ctx.num_rounds = N_ROUND;
 
     br_aes_small_cbcdec_run(&ctx, (void*) data, iv, DATA_LEN);
 
-    return 0;
+    exit(0);
 
 }
